@@ -1,0 +1,17 @@
+import { AboutSlint, VerticalBox } from "std-widgets.slint";
+
+export component MainWindow inherits Window {
+    in property <image> img;
+
+    HorizontalLayout {
+        Image {
+            height: 100%;
+            source: @image-url("com.obsproject.Studio.svg");
+        }
+
+        Image {
+            height: 100%;
+            source: img;
+        }
+    }
+}
